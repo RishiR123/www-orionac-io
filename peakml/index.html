@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0d0d" />
+    <title>PeakML — Never clean the same file twice · Orionac</title>
+    <meta name="description" content="PeakML remembers what you did to a messy file, so next month is a click instead of an afternoon. Free, no account, nothing leaves your machine." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/peakml.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-row">
+        <a href="/" class="brand" aria-label="Orionac home"><img src="/images/lockup.svg" alt="Orionac" /></a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/arc/">ARC</a>
+          <a href="/#open-source" aria-current="page">Open source</a>
+          <a href="#">Research</a>
+          <a href="/#story">Company</a>
+          <a href="https://www.orionac.io/peakml/docs/">Docs</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="#" class="nav-signin">Sign in</a>
+          <a href="#download" class="btn btn-pink">Download</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="light pk-page">
+      <!-- Hero -->
+      <section class="pk-hero">
+        <div class="pk-hero-glow" aria-hidden="true"></div>
+        <div class="wrap pk-hero-inner">
+          <p class="eyebrow center"><img src="/favicon.svg" alt="" />PeakML · Open source</p>
+          <h1 class="pk-h1">Never clean the same file <span class="pixel">twice.</span></h1>
+          <p class="pk-lead">
+            For analysts, ops teams and students who get handed the same messy export every month. PeakML remembers
+            what you did to it, so next month is a click instead of an afternoon.
+          </p>
+          <div class="pk-get">
+            <a href="https://github.com/Orion-AC/PeakML-releases/releases/download/v0.4.0/PeakML-0.4.0-win-x64.exe" class="btn btn-ink">Download for Windows</a>
+            <a href="https://www.orionac.io/peakml/docs/" class="btn btn-line">Read the docs</a>
+          </div>
+          <p class="pk-meta mono">Free · No account · Nothing leaves your machine · v0.4.0 · 190 MB · Windows 10 or later</p>
+
+          <figure class="vid pk-vid">
+            <div class="vid-bar"><span class="dots"><i></i><i></i><i></i></span><span class="mono">PeakML</span></div>
+            <video src="/media/peakml.mp4" autoplay muted loop playsinline preload="metadata" aria-label="PeakML cleaning a 1.4 million row CSV"></video>
+            <figcaption>A CSV of 1.4 million rows, open from disk. The numbered list on the left is that file’s whole history, and the thing you point at next month’s export.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Is this you? -->
+      <section class="sec wrap narrow">
+        <p class="eyebrow"><img src="/favicon.svg" alt="" />Is this you?</p>
+        <ol class="you">
+          <li><span class="mono">01</span><p>The same export lands in your inbox every month, <em>and every month you fix the same six things by hand.</em></p></li>
+          <li><span class="mono">02</span><p>Someone asks what you did to the March file. <em>You’ve opened it a hundred times since, and you genuinely don’t know.</em></p></li>
+          <li><span class="mono">03</span><p>A model scored beautifully in testing, <em>then fell over the week it went live.</em></p></li>
+          <li><span class="mono">04</span><p>You averaged a column <em>and got a number that cannot possibly be right.</em></p></li>
+        </ol>
+      </section>
+
+      <!-- What changes -->
+      <section class="sec wrap narrow">
+        <p class="eyebrow"><img src="/favicon.svg" alt="" />What changes for you</p>
+        <h2 class="h-split">Clean it once. <span>Keep the recipe, not the copy.</span></h2>
+        <div class="pk-grid">
+          <article class="tcard">
+            <i class="chip c2"></i>
+            <h3>Do it once, not every month.</h3>
+            <p>Every change you make is written down in order. That list is the thing you keep. Point a saved recipe at a file it was never written on, and it checks it still applies before touching anything.</p>
+            <div class="tart grain g-pink">
+              <div class="ui ui-steps">
+                <p class="ui-label">Applied steps · members.csv</p>
+                <ol>
+                  <li><b>1</b>Remove duplicate rows</li>
+                  <li><b>2</b>Fill missing · median</li>
+                  <li><b>3</b>Fix category spelling</li>
+                  <li class="on"><b>4</b>Run on export_november.csv</li>
+                </ol>
+              </div>
+            </div>
+          </article>
+          <article class="tcard">
+            <i class="chip c1"></i>
+            <h3>Know what you did, six months later.</h3>
+            <p>When a manager, an auditor or you in November asks how a number was produced, the answer already exists. A recipe carries its version, its history and every run.</p>
+            <div class="tart grain g-blue">
+              <div class="ui ui-hist mono">
+                <p><span>v3</span> Fill missing · median <em>Oct 02</em></p>
+                <p><span>v2</span> Drop column notes <em>Sep 14</em></p>
+                <p><span>v1</span> Remove duplicates <em>Aug 30</em></p>
+                <p class="run">✓ Ran on 4 files · last run 2 days ago</p>
+              </div>
+            </div>
+          </article>
+          <article class="tcard">
+            <i class="chip c3"></i>
+            <h3>Catch the mistakes that don’t announce themselves.</h3>
+            <p>Missing values stored as -999 and averaged as if they were real. One category counted twice because of a capital letter. PeakML says so in a plain sentence and offers the fix.</p>
+            <div class="tart grain g-lilac">
+              <div class="ui ui-warn">
+                <p class="w-title">Column <code>income</code> has 412 values of -999</p>
+                <p>These look like missing values. Treated as numbers, they pull the average from 52,300 to 31,880.</p>
+                <span class="w-fix">Treat -999 as missing</span>
+              </div>
+            </div>
+          </article>
+          <article class="tcard">
+            <i class="chip c2"></i>
+            <h3>You’re not locked in.</h3>
+            <p>A recipe exports as a plain Python file that runs on its own. Where a step has no faithful Python equivalent, the code names that step instead of quietly doing something different.</p>
+            <div class="tart grain g-peach">
+              <div class="ui ui-dark mono ui-code">
+                <p><span class="k">import</span> pandas <span class="k">as</span> pd</p>
+                <p>df = pd.read_csv(<span class="s">"export.csv"</span>)</p>
+                <p>df = df.drop_duplicates()</p>
+                <p>df[<span class="s">"income"</span>] = df[<span class="s">"income"</span>].replace(-999, <span class="k">None</span>)</p>
+                <p class="c"># pipeline.py · generated by PeakML</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="note-light mono">Illustrative examples.</p>
+      </section>
+
+      <!-- FAQ -->
+      <section class="sec wrap narrow pk-faq">
+        <div>
+          <p class="eyebrow"><img src="/favicon.svg" alt="" />Before you click</p>
+          <h2 class="h-light">Questions people ask first.</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Does my data go anywhere?</summary>
+            <p>No. The app makes no network calls at all. There is no upload, no account, and nothing to clear with your security team before you open a file.</p>
+          </details>
+          <details>
+            <summary>Do I need to know how to code?</summary>
+            <p>No. Every operation is something you pick and fill in. If you can clean a file in Excel, you can use this.</p>
+          </details>
+          <details>
+            <summary>What does it cost?</summary>
+            <p>Nothing.</p>
+          </details>
+          <details>
+            <summary>What if I outgrow it?</summary>
+            <p>Export the whole thing as a Python file and take it with you. It runs without PeakML installed.</p>
+          </details>
+          <details>
+            <summary>Why does Windows warn me when I run it?</summary>
+            <p>This build isn’t signed with a paid certificate yet. The warning is about that missing certificate, not about anything Windows found in the app. Click More info, then Run anyway.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section class="sec wrap narrow" id="download">
+        <p class="eyebrow"><img src="/favicon.svg" alt="" />Download</p>
+        <h2 class="h-split">PeakML 0.4.0. <span>An early build: expect rough edges, and tell us what breaks.</span></h2>
+        <div class="dl">
+          <article class="dl-card on">
+            <p class="dl-os">Windows</p>
+            <p class="dl-req mono">Windows 10 or later · 64-bit</p>
+            <a href="https://github.com/Orion-AC/PeakML-releases/releases/download/v0.4.0/PeakML-0.4.0-win-x64.exe" class="btn btn-ink">Download installer</a>
+            <p class="dl-file mono">PeakML-0.4.0-win-x64.exe · 190 MB</p>
+          </article>
+          <article class="dl-card">
+            <p class="dl-os">macOS</p>
+            <p class="dl-req mono">Coming soon</p>
+            <a href="https://www.orionac.io/peakml/#download" class="btn btn-line">Notify me</a>
+          </article>
+          <article class="dl-card">
+            <p class="dl-os">Linux</p>
+            <p class="dl-req mono">In progress</p>
+          </article>
+        </div>
+        <div class="hash">
+          <p class="mono"><span>sha256</span> c8d62ee54e977d5355c0d3cbca0e583dd45edc5124b8618587c9ee96153b7c38</p>
+          <p>To check the file you received, run <code>Get-FileHash PeakML-0.4.0-win-x64.exe</code> in PowerShell and compare it with the line above.</p>
+          <p>Found a problem? <a href="https://www.orionac.io/contact/">Send it to us</a> or open an issue on the <a href="https://github.com/Orion-AC/PeakML-releases/releases">releases page</a>. The <a href="https://www.orionac.io/peakml/docs/">documentation</a> has the tutorial, every operation, and what every message means.</p>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta">
+        <div class="bars" aria-hidden="true"></div>
+        <div class="wrap cta-inner">
+          <h2 class="h-light">Clean it once. Keep the recipe.</h2>
+          <p>Free, local-first, and yours to take away as Python.</p>
+          <div class="cta-actions">
+            <a href="#download" class="btn btn-ink">Download PeakML</a>
+            <a href="/" class="btn btn-line">Back to Orionac</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-grid">
+        <div>
+          <img src="/images/lockup.svg" alt="Orionac" class="foot-logo" />
+          <p class="foot-tag">Practical AI for everyone</p>
+          <p class="foot-copy">© 2026 Orionac. All rights reserved.</p>
+        </div>
+        <div><h4>Products</h4><a href="/arc/">ARC</a><h4 class="h4-gap">Open source</h4><a href="/peakml/">PeakML</a><a href="/#open-source">Valley</a></div>
+        <div><h4>Company</h4><a href="#">About us</a><a href="/#story">Careers</a><a href="#">Contact us</a></div>
+        <div><h4>Resources</h4><a href="https://www.orionac.io/peakml/docs/">Docs</a><a href="#">Research</a><a href="#">Blog</a></div>
+        <div><h4>Legal</h4><a href="#">Terms of Service</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a></div>
+      </div>
+    </footer>
+  </body>
+</html>

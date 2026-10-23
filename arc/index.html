@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101013" />
+    <title>ARC — A decision model for customer agents · Orionac</title>
+    <meta name="description" content="ARC is a decision model for customer agents from Orionac. In development, releasing early January 2027." />
+    <link rel="icon" type="image/svg+xml" href="/images/arc-mark.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/arc.css" />
+  </head>
+  <body class="arc-page">
+    <header class="nav">
+      <div class="wrap nav-row">
+        <a href="/" class="brand" aria-label="Orionac home"><img src="/images/lockup.svg" alt="Orionac" /></a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="/arc/" aria-current="page">ARC</a>
+          <a href="/#open-source">Open source</a>
+          <a href="#">Research</a>
+          <a href="/#story">Company</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="#" class="nav-signin">Sign in</a>
+          <a href="/#deck" class="btn btn-pink">Request the deck</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="ax-hero wrap">
+        <div class="ax-hero-copy">
+          <p class="ax-k mono"><i></i>Model 01 · In development</p>
+          <h1>ARC is a decision model for customer agents.</h1>
+          <p class="ax-lede">It reasons through a problem in steps, picks the next action, and knows when to hand the customer to a person.</p>
+          <p class="ax-date">Releasing early January 2027.</p>
+          <div class="ax-actions">
+            <a href="/#deck" class="ax-btn">Request the deck</a>
+            <a href="/" class="ax-btn ax-btn-line">Back to Orionac</a>
+          </div>
+        </div>
+        <canvas class="ax-mark" data-pxmark aria-hidden="true"></canvas>
+      </section>
+
+      <canvas class="ax-band" data-pxband aria-hidden="true"></canvas>
+
+      <!-- Thinking -->
+      <section class="ax-think wrap">
+        <div class="ax-think-copy">
+          <h2>It thinks in steps, not in words.</h2>
+          <p>ARC works through several steps before it acts, and it doesn’t spell them out as text along the way. It reasons in a high-dimensional space, which is a big part of why it’s fast.</p>
+        </div>
+        <div class="ax-think-stage">
+          <canvas data-thought aria-hidden="true"></canvas>
+          <p class="ax-cap mono">An impression of multi-step reasoning, not a diagram of the model.</p>
+        </div>
+      </section>
+
+      <!-- What it does -->
+      <section class="ax-rows wrap">
+        <article>
+          <i class="sq s1"></i>
+          <h3>You set the rules. It follows them.</h3>
+          <p>Register your policy and the actions you allow once. Each request then reads only the new message.</p>
+        </article>
+        <article>
+          <i class="sq s2"></i>
+          <h3>It reasons in steps. You get one answer.</h3>
+          <p>Several steps of reasoning come back as one next action and an honest confidence your agent can act on.</p>
+        </article>
+        <article>
+          <i class="sq s3"></i>
+          <h3>It knows its limits. A person takes over.</h3>
+          <p>When ARC isn’t sure, or your policy says a person should decide, it hands over instead of guessing.</p>
+        </article>
+        <article>
+          <i class="sq s4"></i>
+          <h3>It stays small. So does the bill.</h3>
+          <p>Built to do one job well, so it’s cheap to run and fast to answer.</p>
+        </article>
+      </section>
+
+      <!-- More to come -->
+      <section class="ax-more wrap">
+        <div>
+          <h2>More details soon.</h2>
+          <p>We’re building ARC now. This page will be updated as we get closer to the release.</p>
+        </div>
+        <dl>
+          <div><dt>Benchmarks</dt><dd class="mono">Coming soon</dd></div>
+          <div><dt>Model sizes</dt><dd class="mono">Coming soon</dd></div>
+          <div><dt>Pricing</dt><dd class="mono">Coming soon</dd></div>
+          <div><dt>Access</dt><dd class="mono">Coming soon</dd></div>
+          <div><dt>Release</dt><dd class="mono pk">Early January 2027</dd></div>
+        </dl>
+      </section>
+
+      <canvas class="ax-band ax-band-foot" data-pxband aria-hidden="true"></canvas>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-grid">
+        <div>
+          <img src="/images/lockup.svg" alt="Orionac" class="foot-logo" />
+          <p class="foot-tag">Practical AI for everyone</p>
+          <p class="foot-copy">© 2026 Orionac. All rights reserved.</p>
+        </div>
+        <div><h4>Products</h4><a href="/arc/">ARC</a><h4 class="h4-gap">Open source</h4><a href="/peakml/">PeakML</a><a href="/#open-source">Valley</a></div>
+        <div><h4>Company</h4><a href="#">About us</a><a href="/#story">Careers</a><a href="#">Contact us</a></div>
+        <div><h4>Resources</h4><a href="#">Docs</a><a href="#">Research</a><a href="#">Blog</a></div>
+        <div><h4>Legal</h4><a href="#">Terms of Service</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a></div>
+      </div>
+    </footer>
+    <script type="module" src="/src/arcpage.js"></script>
+  </body>
+</html>
