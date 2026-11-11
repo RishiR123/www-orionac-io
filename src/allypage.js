@@ -1,12 +1,12 @@
-// ARC page, in ARC green: the horned pixel mark assembles, the bands drift, and the thinking grid
+// Ally page, in Ally green: the horned pixel mark assembles, the bands drift, and the thinking grid
 // steps through its reasoning on a loop while it is on screen.
-import { ACCENT, ARC_STEPS, pixelBand, pixelMark, thoughtGrid } from './pixel.js'
+import { ACCENT, ALLY_STEPS, pixelBand, pixelMark, thoughtGrid } from './pixel.js'
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
-const mark = pixelMark(document.querySelector('[data-pxmark]'), 28, { horns: true, steps: ARC_STEPS, accent: ACCENT })
-const bands = [...document.querySelectorAll('[data-pxband]')].map((c) => pixelBand(c, { steps: ARC_STEPS, accent: ACCENT }))
+const mark = pixelMark(document.querySelector('[data-pxmark]'), 28, { horns: true, steps: ALLY_STEPS, accent: ACCENT })
+const bands = [...document.querySelectorAll('[data-pxband]')].map((c) => pixelBand(c, { steps: ALLY_STEPS, accent: ACCENT }))
 const thinkCanvas = document.querySelector('[data-thought]')
-const think = thoughtGrid(thinkCanvas, { steps: ARC_STEPS, accent: ACCENT })
+const think = thoughtGrid(thinkCanvas, { steps: ALLY_STEPS, accent: ACCENT })
 
 const LOOP = 6 // seconds per run through the reasoning steps
 let thinkVisible = false
