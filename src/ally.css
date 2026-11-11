@@ -1,10 +1,10 @@
-/* ARC page, in Mistral's way: flat dark colour, plain regular-weight type,
-   pixel blocks drawn from ARC's horned mark, in ARC green. No glow, no gradient, no grain. */
+/* Ally page, in Mistral's way: flat dark colour, plain regular-weight type,
+   pixel blocks drawn from Ally's horned mark, in Ally green. No glow, no gradient, no grain. */
 
-.arc-page { background: #101013; color: var(--paper); }
-.arc-page .nav { background: #101013; border-bottom: 1px solid rgb(255 255 255 / 0.08); }
+.ally-page { background: #101013; color: var(--paper); }
+.ally-page .nav { background: #101013; border-bottom: 1px solid rgb(255 255 255 / 0.08); }
 .nav-links a[aria-current='page'] { color: var(--paper); }
-.arc-page h1, .arc-page h2, .arc-page h3 { font-weight: 500; letter-spacing: -0.025em; }
+.ally-page h1, .ally-page h2, .ally-page h3 { font-weight: 500; letter-spacing: -0.025em; }
 
 .ax-k { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: rgb(245 245 245 / 0.6); }
 .ax-k i { width: 10px; height: 10px; background: var(--pink); }
@@ -15,7 +15,7 @@
 .ax-lede { margin: 26px 0 0; max-width: 36ch; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.55; color: rgb(245 245 245 / 0.72); }
 .ax-date { margin: 20px 0 0; font-size: 1.1rem; color: var(--pink); }
 .ax-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-.ax-btn { display: inline-flex; align-items: center; height: 48px; padding: 0 22px; border-radius: 4px; background: var(--arc); color: #101013; font-weight: 500; transition: background 0.2s; }
+.ax-btn { display: inline-flex; align-items: center; height: 48px; padding: 0 22px; border-radius: 4px; background: var(--ally); color: #101013; font-weight: 500; transition: background 0.2s; }
 .ax-btn:hover { background: var(--paper); }
 .ax-btn-line { background: transparent; color: var(--paper); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.25); }
 .ax-btn-line:hover { background: rgb(255 255 255 / 0.06); }
@@ -51,7 +51,7 @@
 .ax-more dd { margin: 0; font-size: 13px; color: rgb(245 245 245 / 0.5); }
 .ax-more dd.pk { color: var(--pink); }
 
-.arc-page .foot { background: #101013; border-top: 0; }
+.ally-page .foot { background: #101013; border-top: 0; }
 
 @media (max-width: 900px) {
   .ax-hero, .ax-think, .ax-more { grid-template-columns: 1fr; gap: 40px; }

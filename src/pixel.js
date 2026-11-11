@@ -1,14 +1,14 @@
-// Pixel graphics for ARC, in the spirit of Mistral's block art: flat squares,
+// Pixel graphics for Ally, in the spirit of Mistral's block art: flat squares,
 // stepped colours, no glow. Everything is drawn crisp on a canvas.
 import { HORNS_BOX, HORNS_PATH, MARK_BOX, MARK_PATH } from './markpath.js'
 
 // Orionac pink, stepped from deep to pale, plus off-white.
 export const STEPS = ['#c2185b', '#e0408a', '#ff69b4', '#ff8fc6', '#ffb6d9', '#ffd9ec', '#f5f5f5']
-// ARC green, stepped the same way. ARC carries a pink hint (ACCENT).
+// Ally green, stepped the same way. Ally carries a pink hint (ACCENT).
 export const ACCENT = '#ff69b4'
-export const ARC_STEPS = ['#0d7a42', '#17a65a', '#2fd27a', '#62e29c', '#9cefc0', '#d2f9e4', '#f5f5f5']
+export const ALLY_STEPS = ['#0d7a42', '#17a65a', '#2fd27a', '#62e29c', '#9cefc0', '#d2f9e4', '#f5f5f5']
 // The faint link drawn between reasoning steps, per palette.
-const LINK = new Map([[STEPS, '#5a2340'], [ARC_STEPS, '#1d4a33']])
+const LINK = new Map([[STEPS, '#5a2340'], [ALLY_STEPS, '#1d4a33']])
 
 /** Size a canvas to its CSS box at device pixel ratio; returns the 2D context. */
 function fit(canvas) {
@@ -29,7 +29,7 @@ const hash = (n) => {
   return x - Math.floor(x)
 }
 
-/** The mark rasterised to an n×n grid of cells; with horns, ARC's mark. */
+/** The mark rasterised to an n×n grid of cells; with horns, Ally's mark. */
 export function markCells(n, horns = false) {
   const c = document.createElement('canvas')
   c.width = n

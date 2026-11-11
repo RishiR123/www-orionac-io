@@ -7,7 +7,7 @@ export default defineConfig({
       input: {
         home: resolve(import.meta.dirname, 'index.html'),
         peakml: resolve(import.meta.dirname, 'peakml/index.html'),
-        arc: resolve(import.meta.dirname, 'arc/index.html'),
+        ally: resolve(import.meta.dirname, 'ally/index.html'),
       },
     },
   },

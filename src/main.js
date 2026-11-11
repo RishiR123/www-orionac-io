@@ -1,4 +1,4 @@
-import { ACCENT, ARC_STEPS, pixelBand, pixelMark, thoughtGrid } from './pixel.js'
+import { ACCENT, ALLY_STEPS, pixelBand, pixelMark, thoughtGrid } from './pixel.js'
 
 // Hero story, cut like a film trailer. The section is pinned for ten
 // screens; scroll position is the playhead. Shots:
@@ -226,25 +226,25 @@ if (story) {
   }
 }
 
-// Introducing ARC: an intro film made of code. A 19-second timeline drives
-// six scenes (title, chat, thinking, weighing, decision, release date). It plays
+// Introducing Ally-1.0: an intro film made of code. A 20-second timeline drives
+// six scenes (title, chat, one pass, weighing, decision, release date). It plays
 // while on screen and loops, with no player chrome around it.
 const film = document.querySelector('[data-film]')
 if (film && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const DUR = 19
+  const DUR = 20
   const scenes = [...film.querySelectorAll('.sc')]
   const typed = [...film.querySelectorAll('[data-type]')]
   const rows = [...film.querySelectorAll('.acts li')]
-  // ARC's own look: the horned mark, in green with a pink hint.
-  const thought = thoughtGrid(film.querySelector('[data-thought]'), { steps: ARC_STEPS, accent: ACCENT })
-  const mark = pixelMark(film.querySelector('[data-pxmark]'), 24, { horns: true, steps: ARC_STEPS, accent: ACCENT })
-  const band = pixelBand(film.querySelector('[data-pxband]'), { steps: ARC_STEPS, accent: ACCENT })
+  // Ally's own look: the horned mark, in green with a pink hint.
+  const thought = thoughtGrid(film.querySelector('[data-thought]'), { steps: ALLY_STEPS, accent: ACCENT })
+  const mark = pixelMark(film.querySelector('[data-pxmark]'), 24, { horns: true, steps: ALLY_STEPS, accent: ACCENT })
+  const band = pixelBand(film.querySelector('[data-pxband]'), { steps: ALLY_STEPS, accent: ACCENT })
   const clamp = (v) => Math.min(1, Math.max(0, v))
   const span = (v, a, b) => clamp((v - a) / (b - a))
   const out3 = (t) => 1 - Math.pow(1 - t, 3)
   // Scene windows in seconds: [in, out].
   // Intro card, chat, thinking, weighing, decision, release date.
-  const W = [[0, 3.2], [3.2, 8], [8, 11.6], [11.6, 14.8], [14.8, 17], [17, 19]]
+  const W = [[0, 3.2], [3.2, 8], [8, 11.6], [11.6, 14.8], [14.8, 18], [18, 20]]
   // Final probabilities, and the noise they settle out of.
   const FINAL = [0.02, 0.01, 0.07, 0.03, 0.87]
 
