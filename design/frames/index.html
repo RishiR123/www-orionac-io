@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Frames · Orionac</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="./frames.css" />
+  </head>
+  <body>
+    <main class="wrap sheet">
+      <span class="label">Design frames · round 1 · for sign-off</span>
+      <h1 style="margin-top: 12px">One system for orionac.io</h1>
+      <p class="intro">Still mock-ups, not the live site. Nothing here ships until you approve it. Dashed pink outlines mark words that are waiting for you.</p>
+
+      <h2>Frames</h2>
+      <div class="frames-list">
+        <a href="./home.html"><h3>Home</h3><p>Full page. Narrow the window to see the phone layout.</p></a>
+        <a class="todo"><h3>Ally 1.0</h3><p>Round 2, once this direction is agreed.</p></a>
+        <a class="todo"><h3>PeakML</h3><p>Round 2.</p></a>
+        <a class="todo"><h3>Contact · About · Legal · 404</h3><p>Round 2.</p></a>
+      </div>
+
+      <h2>Colour</h2>
+      <div class="sw">
+        <div><i style="background: #111111"></i>Ink #111111<br />brand</div>
+        <div><i style="background: #f5f5f5"></i>Paper #F5F5F5<br />brand</div>
+        <div><i style="background: #ff69b4"></i>Pink #FF69B4<br />brand · one main action per screen</div>
+        <div><i style="background: #2fd27a"></i>Green #2FD27A<br />Ally only</div>
+        <div><i style="background: #18181a"></i>Raised #18181A<br />form fields</div>
+        <div><i style="background: #ececee"></i>Panel #ECECEE<br />picture areas on light</div>
+      </div>
+      <p class="intro">Flat colour only. No gradients, glow or grain. Dark and light sections alternate; lines are 1px at 12% strength.</p>
+
+      <h2>Type</h2>
+      <div class="type-row"><span class="label">Display · Geist 400<br />44–76px</span><p style="font-size: var(--t-display); letter-spacing: -0.03em; line-height: 1.08">Models you can <span class="pixel">rely on.</span></p></div>
+      <div class="type-row"><span class="label">Heading · Geist 400<br />32–48px</span><p style="font-size: var(--t-h2); letter-spacing: -0.03em; line-height: 1.08">Never clean the same file twice.</p></div>
+      <div class="type-row"><span class="label">Sub-heading · Geist 500<br />20–24px</span><h3>You set the choices.</h3></div>
+      <div class="type-row"><span class="label">Body · Geist 400<br />18px</span><p style="max-width: 40rem">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p></div>
+      <div class="type-row"><span class="label">Label · Geist Mono<br />12px caps</span><span class="label" style="color: var(--paper)">Model 01 · In development</span></div>
+      <div class="type-row"><span class="label">Accent · Geist Pixel</span><p class="pixel" style="font-size: 2rem">one phrase per page, never body text</p></div>
+
+      <h2>Spacing</h2>
+      <div class="sp">
+        <div><i style="width: 8px"></i>8</div><div><i style="width: 16px"></i>16</div><div><i style="width: 24px"></i>24</div><div><i style="width: 40px"></i>40</div><div><i style="width: 64px"></i>64</div><div><i style="width: 96px"></i>96</div><div><i style="width: 144px"></i>144</div>
+      </div>
+      <p class="intro">Seven steps. Sections are 144px apart on desktop and 96px on a phone. Corners are 4px everywhere; today the site mixes 4px, 6px, 12px and full pills.</p>
+
+      <h2>Buttons and states</h2>
+      <div class="row">
+        <a class="btn btn-primary">Request the deck</a>
+        <a class="btn btn-primary is-hover">Hover</a>
+        <a class="btn btn-primary is-focus">Keyboard focus</a>
+        <a class="btn btn-primary is-press">Pressed</a>
+      </div>
+      <div class="row" style="margin-top: 16px">
+        <a class="btn btn-solid">Solid</a>
+        <a class="btn btn-line">Outline</a>
+        <a class="btn btn-line is-hover">Outline hover</a>
+        <a class="btn btn-ally">Ally pages</a>
+        <a class="link">Text link →</a>
+      </div>
+
+      <h2>Form fields</h2>
+      <div class="form" style="max-width: 640px">
+        <div class="field"><label>Resting</label><div class="in">Your name</div></div>
+        <div class="field"><label>Focused</label><div class="in is-focus">you@firm.com</div></div>
+        <div class="field wide"><label>Error</label><div class="in is-error">you@firm</div><span class="err">Enter a full email address, like name@firm.com.</span></div>
+      </div>
+
+      <h2>Header on a phone, menu open</h2>
+      <div class="phone">
+        <header class="hdr"><div class="hdr-row"><a class="hdr-brand"><img src="/images/lockup.svg" alt="Orionac" /></a><a class="hdr-menu"><i style="height: 0; border-bottom: 0"></i>Close</a></div></header>
+        <nav class="menu">
+          <a>Ally 1.0 <span>Model</span></a>
+          <a>PeakML <span>Open source</span></a>
+          <a>Vally <span>Open source</span></a>
+          <a>About <span>Company</span></a>
+          <a>Contact</a>
+          <a class="btn btn-primary" style="border-bottom: 0; justify-content: center; font-size: 1rem; letter-spacing: 0">Request the deck</a>
+        </nav>
+      </div>
+
+      <h2>Motion</h2>
+      <table class="motion">
+        <thead><tr><th>What</th><th>Today</th><th>Proposed</th></tr></thead>
+        <tbody>
+          <tr><td>Scroll trailer</td><td>Pins the page for ten screens. No way past it but scrolling.</td><td>Four screens, four shots. A Skip button. Plays once per visit, as now.</td></tr>
+          <tr><td>Section entry</td><td>Nothing moves.</td><td>Heading and content rise 16px and fade in over 0.5s, once, as each section enters. Nothing replays on scroll back.</td></tr>
+          <tr><td>Buttons and links</td><td>Colour change on hover only.</td><td>Hover, keyboard focus and pressed states as drawn above. 0.15s.</td></tr>
+          <tr><td>Header</td><td>Always solid.</td><td>Solid; the bottom line appears once the page scrolls. Phone menu slides down in 0.25s.</td></tr>
+          <tr><td>Ally film</td><td>20-second loop, cannot be paused.</td><td>Same film. Pause button, six scene ticks that fill as it plays, stops when off screen.</td></tr>
+          <tr><td>PeakML video</td><td>10 MB, autoplays on load.</td><td>Poster first, loads when scrolled near, pause button.</td></tr>
+          <tr><td>Ally page marks</td><td>Pixel mark assembles, bands drift, thinking grid.</td><td>Unchanged.</td></tr>
+          <tr><td>Reduce motion</td><td>Trailer and film are skipped.</td><td>Everything above is still: final frames only.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Where the ideas come from</h2>
+      <table class="motion">
+        <thead><tr><th>Site</th><th>What I took</th><th>What I left</th></tr></thead>
+        <tbody>
+          <tr><td>Mistral</td><td>Header built from bordered cells; hairline grid between blocks; flat colour.</td><td>Pixel mascots and block art everywhere. Pixels stay with Ally.</td></tr>
+          <tr><td>Linear</td><td>Left-aligned hero, tight heading, product shown straight after.</td><td>Near-black-on-black contrast.</td></tr>
+          <tr><td>Liquid AI</td><td>A row of plain facts in mono under the hero.</td><td>Serif headings, news rail.</td></tr>
+          <tr><td>Polar Signals</td><td>Footer structure; ruled feature rows.</td><td>—</td></tr>
+          <tr><td>save.design</td><td>Landscape with a dark window on top, which the trailer and film already echo.</td><td>—</td></tr>
+          <tr><td>Sarvam</td><td>Confirmed what to avoid: soft gradient washes and a cookie banner.</td><td>—</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </body>
+</html>
