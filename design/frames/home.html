@@ -6,12 +6,16 @@
     <meta name="robots" content="noindex" />
     <title>Frame · Home · Orionac</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Candidate typefaces, loaded from their foundries for review only. The chosen one will be self-hosted. -->
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Hanken+Grotesk:wght@400..600&family=DM+Mono:wght@400;500&display=swap" />
     <link rel="stylesheet" href="./frames.css" />
   </head>
-  <body>
-    <button class="notes-toggle" type="button" onclick="document.body.classList.toggle('notes-off')">Notes on / off</button>
+  <body data-type="a">
+    <aside class="note"><b>Round 1.1</b>Reworked after Mistral: heavier, larger headings; a new typeface (switch between four with the buttons at the bottom); pixel blocks drawn by the site’s own code; Ally shown as a model card.</aside>
 
-    <aside class="note"><b>Header</b>Bordered cells, after Mistral. Sign in and Research are gone; Contact is new. The pink button no longer wraps on a phone: below 960px the links fold into “Menu”.</aside>
+    <aside class="note"><b>Header</b>Every item is a bordered cell, as on Mistral. “Request the deck” fills its cell in pink. Below 960px the links fold into “Menu”.</aside>
     <header class="hdr">
       <div class="wrap hdr-row">
         <a class="hdr-brand" href="#"><img src="/images/lockup.svg" alt="Orionac" /></a>
@@ -21,22 +25,28 @@
           <a href="#">Company</a>
         </nav>
         <div class="hdr-end">
-          <a href="#" style="font-size: 1rem; color: rgb(245 245 245 / 0.85)">Contact</a>
-          <a href="#" class="btn btn-primary">Request the deck</a>
+          <a href="#">Contact</a>
+          <a href="#" class="go">Request the deck <i class="chev"></i></a>
         </div>
         <a class="hdr-menu" href="#"><i></i>Menu</a>
       </div>
     </header>
 
     <main>
-      <aside class="note"><b>Hero</b>Your headline and lead, unchanged. New: a row of four facts under it, so a visitor learns what Orionac makes before the trailer. Every fact is already on the site.</aside>
+      <aside class="note"><b>Hero</b>Your headline and lead, set much larger and at medium weight. New: a one-line announcement above it, and the Orionac mark built from pixel blocks (it assembles on load, like the Ally mark does today).</aside>
       <section class="hero">
         <div class="wrap">
-          <h1>Cost-efficient AI models you can <span class="pixel">rely on.</span></h1>
-          <p class="hero-lead">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work. From India, for the world.</p>
-          <div class="hero-cta">
-            <a href="#" class="btn btn-solid">Request the deck</a>
-            <a href="#" class="btn btn-line">Meet Ally 1.0</a>
+          <div class="hero-grid">
+            <div>
+              <a href="#" class="news"><span class="chip chip-ally">Model 01</span>Ally 1.0 is releasing early January 2027 <i class="chev"></i></a>
+              <h1>Cost-efficient AI models you can <span class="pixel">rely on.</span></h1>
+              <p class="hero-lead">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work. From India, for the world.</p>
+              <div class="hero-cta">
+                <a href="#" class="btn btn-solid">Request the deck <i class="chev"></i></a>
+                <a href="#" class="btn btn-line">Meet Ally 1.0</a>
+              </div>
+            </div>
+            <canvas class="hero-mark" data-px="mark:22" aria-hidden="true"></canvas>
           </div>
           <div class="facts">
             <div><span class="label">Model</span><p>Ally 1.0 · 0.8B<br />Releasing early January 2027</p></div>
@@ -47,48 +57,64 @@
         </div>
       </section>
 
-      <aside class="note"><b>Trailer</b>Cut from ten screens of scrolling to four, with a Skip button. Proposed cut below drops the “Now put it everywhere” fly-through; say if you would rather drop a different shot. The picture shows the last frame.</aside>
+      <aside class="note"><b>Trailer</b>As in round 1: four screens instead of ten, with a Skip button. The proposed cut drops the “Now put it everywhere” fly-through.</aside>
       <section class="trailer">
         <div class="trailer-still">
-          <p class="trailer-title">Practical AI<br />for <em>everyone.</em></p>
+          <p class="trailer-title disp">Practical AI<br />for <em>everyone.</em></p>
           <a href="#" class="btn btn-line trailer-skip" style="background: rgb(17 17 17 / 0.55)">Skip ↓</a>
         </div>
         <div class="board">
-          <div class="shot"><div class="shot-pic land">Everyone’s building the biggest AI.</div><span class="label">Shot 1</span><p>Wide landscape, slow push-in.</p></div>
-          <div class="shot"><div class="shot-pic pk">We’re not.</div><span class="label">Shot 2</span><p>Hard cut to black, pink.</p></div>
-          <div class="shot"><div class="shot-pic land">Small. Cheap. Actually works.</div><span class="label">Shot 3</span><p>Three words land one by one on a tight crop.</p></div>
-          <div class="shot"><div class="shot-pic land">Practical AI for everyone.</div><span class="label">Shot 4</span><p>Pull back to the full picture. Holds.</p></div>
+          <div class="shot"><div class="shot-pic land disp">Everyone’s building the biggest AI.</div><span class="label">Shot 1</span><p>Wide landscape, slow push-in.</p></div>
+          <div class="shot"><div class="shot-pic pk disp">We’re not.</div><span class="label">Shot 2</span><p>Hard cut to black, pink.</p></div>
+          <div class="shot"><div class="shot-pic land disp">Small. Cheap. Actually works.</div><span class="label">Shot 3</span><p>Three words land one by one on a tight crop.</p></div>
+          <div class="shot"><div class="shot-pic land disp">Practical AI for everyone.</div><span class="label">Shot 4</span><p>Pull back to the full picture. Holds.</p></div>
         </div>
       </section>
 
-      <aside class="note"><b>Ally</b>The film is unchanged (decision scene shown). New: a pause button and scene ticks under it, and three lines from the Ally page beside the link. Green stays Ally’s colour only.</aside>
+      <aside class="note"><b>Ally</b>Rebuilt on Mistral’s model pattern. Left: a spec card on a flat green block, with Ally’s horned pixel mark and spec chips. Right: your film, with pause and scene ticks. Under: ruled rows with a chip each. All wording is from the Ally page; the chip labels are mine (dashed pink).</aside>
       <section class="sec ally rule-d">
         <div class="wrap">
           <div class="sec-head">
-            <div><span class="label">Model 01 · In development</span><h2>Ally 1.0 is a small model for customer conversations.</h2></div>
+            <div><span class="label">Model 01 · In development</span><h2>A small model for customer conversations.</h2></div>
             <p class="mute">In one fast pass it picks from the choices your business defines, gives a calibrated confidence and writes a one-line reply to the customer.</p>
           </div>
-          <div class="stage">
-            <p class="tag">Decision</p>
-            <p class="dec">escalate_to_human</p>
-            <p class="why">Confidence 0.87 · over ₹15,000, so a person decides.</p>
-            <p class="reply"><span>Reply</span>I’ve passed your refund to our team. They’ll get back to you within 24 hours.</p>
+
+          <div class="model">
+            <div class="model-block">
+              <div class="model-card">
+                <canvas class="model-mark" data-px="ally:21" aria-hidden="true"></canvas>
+                <p class="name disp">Ally 1.0</p>
+                <div class="chips"><span class="chip">0.8B</span><span class="chip">In development</span><span class="chip">Jan 2027</span></div>
+                <p>Decides, acts and replies in one pass. When a customer pushes back, it switches itself into a slower mode and decides again.</p>
+                <a href="#" class="btn btn-ally">Read more <i class="chev"></i></a>
+              </div>
+            </div>
+            <div class="model-film">
+              <div class="stage">
+                <p class="tag">Decision</p>
+                <p class="dec">escalate_to_human</p>
+                <p class="why">Confidence 0.87 · over ₹15,000, so a person decides.</p>
+                <p class="reply"><span>Reply</span>I’ve passed your refund to our team. They’ll get back to you within 24 hours.</p>
+              </div>
+              <div class="stage-bar">
+                <span class="pause"><i></i>Pause</span>
+                <span class="ticks"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i></i></span>
+                <span>Illustrative</span>
+              </div>
+            </div>
           </div>
-          <div class="stage-bar">
-            <span class="pause"><i></i>Pause</span>
-            <span class="ticks"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i></i></span>
-            <span>Illustrative</span>
-          </div>
-          <div class="ally-foot">
-            <div><h3>You set the choices.</h3><p>Pass in your options with each request. The one it picks triggers your tool or workflow.</p></div>
-            <div><h3>One pass.</h3><p>A decision, a confidence and one line to the customer that matches the decision.</p></div>
-            <div><h3>A person takes over.</h3><p>When it isn’t sure, or your policy says a person should decide, it hands over.</p></div>
-            <div class="go"><a href="#" class="btn btn-ally">Learn more about Ally 1.0</a></div>
+
+          <div class="rows">
+            <div class="rowi"><h3>You set the choices. It picks one.</h3><p>There are no fixed labels. Pass in your options with each request, and the one it picks triggers your tool or workflow.</p><span class="chip draft">Your choices</span></div>
+            <div class="rowi"><h3>It decides and replies in one pass.</h3><p>A decision head scores each choice and gives a confidence. A language head writes one line to the customer that matches the decision.</p><span class="chip draft">System 1</span></div>
+            <div class="rowi"><h3>When a customer pushes back, it thinks again.</h3><p>It weighs the objection against its earlier decision and decides again, without writing out its reasoning.</p><span class="chip draft">System 1.5</span></div>
+            <div class="rowi"><h3>It understands how customers write.</h3><p>Trained on customer conversations, including Hinglish and other code-mixed messages.</p><span class="chip draft">Hinglish</span></div>
+            <div class="rowi"><h3>It knows its limits. A person takes over.</h3><p>When Ally 1.0 isn’t sure, or your policy says a person should decide, it hands over instead of guessing.</p><span class="chip draft">Handoff</span></div>
           </div>
         </div>
       </section>
 
-      <aside class="note"><b>Open source</b>Same two cards and the same pictures, drawn flat: the pastel gradients, glow and grain are removed. Vally still needs one line from you (dashed pink = waiting for your words).</aside>
+      <aside class="note"><b>Open source</b>Same two cards. The picture areas become flat colour blocks with grid lines (pale pink for PeakML, ink for Vally), in place of pastel gradients and grain. Vally still needs one line from you.</aside>
       <section class="sec light">
         <div class="wrap">
           <div class="sec-head">
@@ -97,12 +123,12 @@
           <div class="cards">
             <article class="card">
               <div class="card-copy">
-                <span class="label">Open source · Desktop app</span>
+                <div class="chips"><span class="chip">Open source</span><span class="chip">Desktop app</span><span class="chip">v0.4.0</span></div>
                 <h3>PeakML is a desktop app for preparing data.</h3>
                 <p>Every change becomes a visible step in a recipe you can version, rerun and export as Python.</p>
-                <a href="#" class="link">Learn more →</a>
+                <a href="#" class="link">Learn more <i class="chev"></i></a>
               </div>
-              <div class="card-art">
+              <div class="card-art pinkb">
                 <div class="ui">
                   <span class="label">Applied steps</span>
                   <ol>
@@ -117,11 +143,11 @@
             </article>
             <article class="card">
               <div class="card-copy">
-                <span class="label">Open source · Whiteboard</span>
+                <div class="chips"><span class="chip">Open source</span><span class="chip">Whiteboard</span></div>
                 <h3>Vally is an AI whiteboard.</h3>
                 <p><span class="draft">Description to come.</span></p>
               </div>
-              <div class="card-art">
+              <div class="card-art inkb">
                 <div class="wb"><span class="a">Q4 plan</span><span class="b">Customer calls</span><span class="c">Pricing ideas</span></div>
               </div>
             </article>
@@ -129,7 +155,7 @@
         </div>
       </section>
 
-      <aside class="note"><b>PeakML</b>Your copy, unchanged. The lilac-to-pink band is replaced by the same flat light surface as the section above; the four points sit on hairlines. The video loads only when scrolled near and gets a pause button.</aside>
+      <aside class="note"><b>PeakML</b>Your copy, unchanged, on the same flat light surface. The four points sit on hairlines. The video loads only when scrolled near and gets a pause button.</aside>
       <section class="sec light rule-l">
         <div class="wrap">
           <div class="sec-head">
@@ -147,26 +173,26 @@
             <div><h3>You’re not locked in.</h3><p>A recipe exports as a plain Python file that runs without PeakML installed.</p></div>
           </div>
           <div class="get">
-            <a href="#" class="btn btn-solid">Download for Windows</a>
+            <a href="#" class="btn btn-solid">Download for Windows <i class="chev"></i></a>
             <a href="#" class="btn btn-line">Learn more</a>
             <span class="mono">v0.4.0 · 190 MB · Windows 10 or later · Free, no account, nothing leaves your machine</span>
           </div>
         </div>
       </section>
 
-      <aside class="note"><b>Story</b>Unchanged apart from spacing. “Join us” now goes to the About and Careers page.</aside>
+      <aside class="note"><b>Story</b>Your words, unchanged. The mark in the middle is now the pixel version, to match the hero. “Join us” goes to the About and Careers page.</aside>
       <section class="sec rule-d">
         <div class="wrap story">
           <p class="l"><strong>Built by a founder who has failed six times.</strong> Three product companies, two service companies and one edtech. This time, we’ve learned the lessons.</p>
-          <img src="/favicon.svg" alt="The Orionac mark" />
+          <canvas data-px="mark:16" aria-label="The Orionac mark" role="img"></canvas>
           <div class="r">
             <p><strong>Make mistakes, learn from them, correct them, repeat.</strong> If that’s you, join us at Orionac Private Limited in Chennai.</p>
-            <a href="#" class="link">Join us →</a>
+            <a href="#" class="link">Join us <i class="chev"></i></a>
           </div>
         </div>
       </section>
 
-      <aside class="note"><b>Programmes</b>The pastel panel and the dotted map are removed; the three names sit in one ruled row. Logos could replace the names if each programme’s brand rules allow it.</aside>
+      <aside class="note"><b>Programmes</b>The three names sit in one ruled row of cells, like Mistral’s customer row. Logos could replace the names if each programme’s brand rules allow it.</aside>
       <section class="sec light">
         <div class="wrap">
           <div class="progs">
@@ -178,7 +204,7 @@
         </div>
       </section>
 
-      <aside class="note"><b>Closing</b>The two dead buttons become a working form that posts to your admin portal. Field names, the consent line and the reply time are drafts for you to word (dashed pink).</aside>
+      <aside class="note"><b>Closing</b>The two dead buttons become a working form that posts to your admin portal. Field names and the consent line are drafts for you to word (dashed pink).</aside>
       <section class="sec rule-d" id="deck">
         <div class="wrap close">
           <div>
@@ -191,13 +217,14 @@
             <div class="field wide"><label class="draft">Firm or fund</label><div class="in">Where you invest from</div></div>
             <div class="field wide"><label class="draft">Anything we should know (optional)</label><div class="in tall"></div></div>
             <p class="consent"><span class="draft">We use these details only to send the deck and follow up.</span> <a href="#" class="link">Privacy policy</a></p>
-            <div class="send"><a href="#" class="btn btn-primary">Request the deck</a><span>Or write to us: <a href="#" class="link">Contact</a></span></div>
+            <div class="send"><a href="#" class="btn btn-primary">Request the deck <i class="chev"></i></a><span>Or write to us: <a href="#" class="link">Contact</a></span></div>
           </div>
         </div>
       </section>
     </main>
 
-    <aside class="note"><b>Footer</b>Docs, Research and Blog are gone until they exist. New: the legal entity and city, and a GitHub link. Other social links need your accounts.</aside>
+    <aside class="note"><b>Footer</b>A band of pink pixel blocks closes the page (the same band the Ally page uses in green; it drifts slowly). Docs, Research and Blog are gone until they exist. New: the legal entity and city, and a GitHub link.</aside>
+    <canvas class="px-band" data-px="band" aria-hidden="true"></canvas>
     <footer class="ftr">
       <div class="wrap">
         <div class="ftr-grid">
@@ -210,5 +237,6 @@
         <div class="ftr-base"><span>© 2026 Orionac Private Limited · Chennai, India</span><span>Report a security issue</span></div>
       </div>
     </footer>
+    <script type="module" src="./frames.js"></script>
   </body>
 </html>

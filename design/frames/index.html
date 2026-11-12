@@ -6,17 +6,50 @@
     <meta name="robots" content="noindex" />
     <title>Frames · Orionac</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Candidate typefaces, loaded from their foundries for review only. The chosen one will be self-hosted. -->
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..700&family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Hanken+Grotesk:wght@400..600&family=DM+Mono:wght@400;500&display=swap" />
     <link rel="stylesheet" href="./frames.css" />
   </head>
-  <body>
+  <body data-type="a">
     <main class="wrap sheet">
-      <span class="label">Design frames · round 1 · for sign-off</span>
+      <span class="label">Design frames · round 1.1 · for sign-off</span>
       <h1 style="margin-top: 12px">One system for orionac.io</h1>
-      <p class="intro">Still mock-ups, not the live site. Nothing here ships until you approve it. Dashed pink outlines mark words that are waiting for you.</p>
+      <p class="intro">Still mock-ups, not the live site. Nothing here ships until you approve it. Dashed pink outlines mark words that are waiting for you. The buttons along the bottom switch the typeface on this page and on the home frame.</p>
+
+      <h2>Typeface: pick one</h2>
+      <p class="intro">Geist, the face the site uses today, is the default in Vercel's tooling, so it turns up on a great many AI-generated sites. That is a large part of why the site reads as machine-made. Mistral draws its own face, a heavy grotesque at weight 500 with tight spacing. These four are the nearest you can licence without commissioning one. Each sample uses your own headline.</p>
+      <div class="spec" data-type="a">
+        <div class="who"><b>A · Switzer</b><span>Indian Type Foundry (Ahmedabad), free for commercial use. A plain Swiss grotesque at weight 500, the closest in feel to Mistral. My pick.</span></div>
+        <div class="show" style="font-family: 'Switzer'"><p class="big" style="font-weight: 500; letter-spacing: -0.028em">Cost-efficient AI models you can <span class="pixel">rely on.</span></p><p style="font-family: 'Switzer'">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p><span class="label" style="font-family: 'DM Mono'">Model 01 · In development · DM Mono</span></div>
+        <button type="button" data-set-type="a">Use A</button>
+      </div>
+      <div class="spec" data-type="b">
+        <div class="who"><b>B · Anek Latin</b><span>Ek Type (Mumbai), open licence. Set slightly wide here. Designed alongside Indian scripts, so Tamil and Hindi pages later would match.</span></div>
+        <div class="show" style="font-family: 'Anek Latin'"><p class="big" style="font-weight: 500; letter-spacing: -0.02em; font-stretch: 112%">Cost-efficient AI models you can <span class="pixel">rely on.</span></p><p>Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p><span class="label" style="font-family: 'DM Mono'">Model 01 · In development · DM Mono</span></div>
+        <button type="button" data-set-type="b">Use B</button>
+      </div>
+      <div class="spec" data-type="c">
+        <div class="who"><b>C · Bricolage Grotesque</b><span>Open licence. Headings only, with Hanken Grotesk for text. More character: ink traps show at large sizes.</span></div>
+        <div class="show"><p class="big" style="font-family: 'Bricolage Grotesque'; font-weight: 500; letter-spacing: -0.03em">Cost-efficient AI models you can <span class="pixel">rely on.</span></p><p style="font-family: 'Hanken Grotesk'">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p><span class="label" style="font-family: 'DM Mono'">Model 01 · In development · DM Mono</span></div>
+        <button type="button" data-set-type="c">Use C</button>
+      </div>
+      <div class="spec" data-type="d">
+        <div class="who"><b>D · Zodiak</b><span>Indian Type Foundry, free for commercial use. A serif for headings, with Switzer for text. Furthest from the usual AI look, closest to Liquid AI's.</span></div>
+        <div class="show"><p class="big" style="font-family: 'Zodiak'; font-weight: 400; letter-spacing: -0.015em">Cost-efficient AI models you can <span class="pixel">rely on.</span></p><p style="font-family: 'Switzer'">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p><span class="label" style="font-family: 'DM Mono'">Model 01 · In development · DM Mono</span></div>
+        <button type="button" data-set-type="d">Use D</button>
+      </div>
+      <div class="spec" data-type="g">
+        <div class="who"><b>Now · Geist</b><span>For comparison: today's site.</span></div>
+        <div class="show" style="font-family: Geist"><p class="big" style="font-weight: 400; letter-spacing: -0.035em">Cost-efficient AI models you can <span class="pixel">rely on.</span></p><p>Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p><span class="label" style="font-family: 'Geist Mono'">Model 01 · In development · Geist Mono</span></div>
+        <button type="button" data-set-type="g">Use this</button>
+      </div>
+      <p class="intro">Geist Pixel stays for the one pixel phrase per page (“rely on.”): it matches the pixel blocks, and only appears at display size.</p>
 
       <h2>Frames</h2>
       <div class="frames-list">
-        <a href="./home.html"><h3>Home</h3><p>Full page. Narrow the window to see the phone layout.</p></a>
+        <a href="./home.html"><h3>Home</h3><p>Full page, reworked after Mistral. Narrow the window to see the phone layout.</p></a>
         <a class="todo"><h3>Ally 1.0</h3><p>Round 2, once this direction is agreed.</p></a>
         <a class="todo"><h3>PeakML</h3><p>Round 2.</p></a>
         <a class="todo"><h3>Contact · About · Legal · 404</h3><p>Round 2.</p></a>
@@ -29,16 +62,24 @@
         <div><i style="background: #ff69b4"></i>Pink #FF69B4<br />brand · one main action per screen</div>
         <div><i style="background: #2fd27a"></i>Green #2FD27A<br />Ally only</div>
         <div><i style="background: #18181a"></i>Raised #18181A<br />form fields</div>
-        <div><i style="background: #ececee"></i>Panel #ECECEE<br />picture areas on light</div>
+        <div><i style="background: #ffd9ec"></i>Pale pink #FFD9EC<br />picture blocks</div>
+        <div><i style="background: #62e29c"></i>Soft green #62E29C<br />Ally picture blocks</div>
       </div>
-      <p class="intro">Flat colour only. No gradients, glow or grain. Dark and light sections alternate; lines are 1px at 12% strength.</p>
+      <p class="intro">Flat colour only. No gradients, glow or grain. Pictures sit on flat colour blocks with a faint grid, as Mistral's do. Dark and light sections alternate; lines are 1px at 12% strength. The pale pink and soft green are steps already used by the pixel art in <code>src/pixel.js</code>.</p>
+
+      <h2>Pixel blocks</h2>
+      <div class="row">
+        <canvas data-px="mark:22" style="width: 160px; aspect-ratio: 1" aria-hidden="true"></canvas>
+        <canvas data-px="ally:21" style="width: 160px; aspect-ratio: 1" aria-hidden="true"></canvas>
+        <p class="mute" style="max-width: 32rem">Mistral's signature is pixel art. Yours already exists: the site's own code draws the Orionac mark and Ally's horned mark from blocks. Round 1.1 uses them in the hero, the story, Ally's model card and a band above the footer, all drawn by <code>src/pixel.js</code>.</p>
+      </div>
 
       <h2>Type</h2>
-      <div class="type-row"><span class="label">Display · Geist 400<br />44–76px</span><p style="font-size: var(--t-display); letter-spacing: -0.03em; line-height: 1.08">Models you can <span class="pixel">rely on.</span></p></div>
-      <div class="type-row"><span class="label">Heading · Geist 400<br />32–48px</span><p style="font-size: var(--t-h2); letter-spacing: -0.03em; line-height: 1.08">Never clean the same file twice.</p></div>
-      <div class="type-row"><span class="label">Sub-heading · Geist 500<br />20–24px</span><h3>You set the choices.</h3></div>
-      <div class="type-row"><span class="label">Body · Geist 400<br />18px</span><p style="max-width: 40rem">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p></div>
-      <div class="type-row"><span class="label">Label · Geist Mono<br />12px caps</span><span class="label" style="color: var(--paper)">Model 01 · In development</span></div>
+      <div class="type-row"><span class="label">Display · chosen face<br />48–96px</span><p class="disp" style="font-size: var(--t-display); line-height: 1">Models you can <span class="pixel">rely on.</span></p></div>
+      <div class="type-row"><span class="label">Heading · chosen face<br />34–56px</span><p class="disp" style="font-size: var(--t-h2); line-height: 1.06">Never clean the same file twice.</p></div>
+      <div class="type-row"><span class="label">Sub-heading · 500<br />20–24px</span><h3>You set the choices.</h3></div>
+      <div class="type-row"><span class="label">Body · 400<br />18px</span><p style="max-width: 40rem">Orionac builds small AI models that are cheap to run and reliable enough to trust with real work.</p></div>
+      <div class="type-row"><span class="label">Label · mono<br />12px caps</span><span class="label" style="color: var(--paper)">Model 01 · In development</span></div>
       <div class="type-row"><span class="label">Accent · Geist Pixel</span><p class="pixel" style="font-size: 2rem">one phrase per page, never body text</p></div>
 
       <h2>Spacing</h2>
@@ -101,7 +142,7 @@
       <table class="motion">
         <thead><tr><th>Site</th><th>What I took</th><th>What I left</th></tr></thead>
         <tbody>
-          <tr><td>Mistral</td><td>Header built from bordered cells; hairline grid between blocks; flat colour.</td><td>Pixel mascots and block art everywhere. Pixels stay with Ally.</td></tr>
+          <tr><td>Mistral</td><td>Header built from bordered cells; heavy display type at weight 500; pixel chevrons in buttons; a model card on a flat colour block with spec chips; pictures on flat blocks with a faint grid; ruled rows with a tag each.</td><td>Their own typeface and mascots. Your pixel art is your own mark, drawn by the site's code.</td></tr>
           <tr><td>Linear</td><td>Left-aligned hero, tight heading, product shown straight after.</td><td>Near-black-on-black contrast.</td></tr>
           <tr><td>Liquid AI</td><td>A row of plain facts in mono under the hero.</td><td>Serif headings, news rail.</td></tr>
           <tr><td>Polar Signals</td><td>Footer structure; ruled feature rows.</td><td>—</td></tr>
@@ -110,5 +151,6 @@
         </tbody>
       </table>
     </main>
+    <script type="module" src="./frames.js"></script>
   </body>
 </html>
