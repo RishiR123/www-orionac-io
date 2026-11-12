@@ -13,9 +13,9 @@ const KEY = 'orionac:frame-type'
 
 const read = () => {
   try {
-    return localStorage.getItem(KEY) || 'a'
+    return localStorage.getItem(KEY) || 'g'
   } catch {
-    return 'a'
+    return 'g'
   }
 }
 
