@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex" />
-    <title>Motion prototype · Home · Orionac</title>
+    <title>Prototype · Home for businesses · Orionac</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="./motion.css" />
   </head>
@@ -13,223 +13,127 @@
       <div class="col hdr-row">
         <a href="#"><img src="./lockup-ink.svg" alt="Orionac" /></a>
         <nav aria-label="Main">
+          <a href="#problem">The problem</a>
           <a href="#ally">Ally 1.0</a>
-          <a href="#products">Open source</a>
-          <a href="#story">Company</a>
+          <a href="#company">Company</a>
         </nav>
         <div class="hdr-end">
-          <a href="#close" class="btn btn-line">Contact</a>
-          <a href="#close" class="btn btn-ink">Request the deck <span class="arr">›</span></a>
+          <a href="#" class="btn btn-line">Contact</a>
+          <a href="#pilot" class="btn btn-ink">Join the pilot <span class="arr">›</span></a>
         </div>
         <a href="#" class="menu-btn">Menu</a>
       </div>
     </header>
 
     <main>
-      <!-- Hero: a ribbon of pink pixel blocks flows in from the top right -->
-      <section class="hero" data-hero>
+      <!-- 1. What it is, for whom -->
+      <section class="hero go" data-hero>
         <canvas class="ribbon" data-ribbon aria-hidden="true"></canvas>
         <div class="col hero-in">
-          <p class="ticker"><span class="live"></span><span class="draft">Ally 1.0, deciding live:</span> <b data-tick-label>refund_request</b> <span class="num" data-tick-num>0.00</span></p>
+          <p class="eyebrow g"><i></i>Ally 1.0 · Releasing early January 2027</p>
           <h1>
-            <span class="k" data-words>Cost-efficient AI models you can <span class="pixel">rely on.</span></span>
-            <span class="g" data-words>Orionac builds small AI models that are cheap to run and reliable enough to trust with real work. From India, for the world.</span>
+            <span class="k">Ally 1.0 is a small model for customer conversations.</span>
+            <span class="g">In one fast pass it picks from the choices your business defines, gives a calibrated confidence and writes a one-line reply to the customer.</span>
           </h1>
           <div class="hero-cta">
-            <a href="#close" class="btn btn-ink">Request the deck <span class="arr">›</span></a>
-            <a href="#ally" class="btn btn-line">Meet Ally 1.0 <span class="arr">›</span></a>
+            <a href="#pilot" class="btn btn-pink">Join the pilot <span class="arr">›</span></a>
+            <a href="#problem" class="btn btn-line">Why it exists <span class="arr">›</span></a>
           </div>
         </div>
-        <div class="marquee" aria-label="Programmes and products">
+        <div class="marquee" aria-label="Programmes">
           <div class="marquee-track">
-            <span><i></i>Google for Startups</span><span><i></i>NVIDIA Inception Program</span><span><i></i>AWS Activate</span><span><i class="g"></i>Ally 1.0</span><span><i></i>PeakML</span><span><i></i>Vally</span><span><i></i>Built in Chennai</span>
-            <span aria-hidden="true"><i></i>Google for Startups</span><span aria-hidden="true"><i></i>NVIDIA Inception Program</span><span aria-hidden="true"><i></i>AWS Activate</span><span aria-hidden="true"><i class="g"></i>Ally 1.0</span><span aria-hidden="true"><i></i>PeakML</span><span aria-hidden="true"><i></i>Vally</span><span aria-hidden="true"><i></i>Built in Chennai</span>
+            <span><i></i>Google for Startups</span><span><i></i>NVIDIA Inception Program</span><span><i></i>AWS Activate</span>
+            <span><i></i>Google for Startups</span><span><i></i>NVIDIA Inception Program</span><span><i></i>AWS Activate</span>
+            <span aria-hidden="true"><i></i>Google for Startups</span><span aria-hidden="true"><i></i>NVIDIA Inception Program</span><span aria-hidden="true"><i></i>AWS Activate</span>
+            <span aria-hidden="true"><i></i>Google for Startups</span><span aria-hidden="true"><i></i>NVIDIA Inception Program</span><span aria-hidden="true"><i></i>AWS Activate</span>
           </div>
         </div>
       </section>
 
-      <!-- Products: every card moves -->
-      <section class="sec tint" id="products">
+      <!-- 2. The problem a business already feels -->
+      <section class="sec tint" id="problem">
         <div class="guides" aria-hidden="true"><div class="col"><i></i><i></i><i></i><i></i></div></div>
         <div class="col">
-          <p class="lede" data-rise><span class="k">Small models for real work.</span> <span class="g draft">One model in development, two open-source tools you can use today, all built to be cheap to run and easy to trust.</span></p>
-
-          <div class="bento">
-            <article class="card wide" data-rise data-demo="ally">
-              <div class="card-h"><h3>Ally 1.0 picks from your choices, gives a confidence and replies <span>in one pass.</span></h3><span class="plus">+</span></div>
-              <div class="card-art grid-bg bg-green">
-                <div class="ally-demo">
-                  <div class="pane">
-                    <p class="t">Customer chat</p>
-                    <div class="bubbles">
-                      <p class="bub">I bought headphones last week and they stopped working.</p>
-                      <p class="bub">It’s order 48213. I just want my money back.</p>
-                      <p class="bub">So can I get the refund today?</p>
-                      <p class="bub me">I’ve passed your refund to our team. They’ll get back to you within 24 hours.</p>
-                    </div>
-                  </div>
-                  <div class="pane">
-                    <p class="t">Your choices</p>
-                    <ul class="bars">
-                      <li><span>answer_from_kb</span><i></i><em>0.00</em></li>
-                      <li><span>look_up_order</span><i></i><em>0.00</em></li>
-                      <li><span>issue_refund</span><i></i><em>0.00</em></li>
-                      <li><span>ask_clarifying_question</span><i></i><em>0.00</em></li>
-                      <li><span>escalate_to_human</span><i></i><em>0.00</em></li>
-                    </ul>
-                    <p class="verdict">Decision <b>escalate_to_human · 0.87</b><br />Over ₹15,000, so a person decides.</p>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" data-rise data-demo="peakml">
-              <div class="card-h"><h3>PeakML remembers what you did to a file. <span>Open source.</span></h3><span class="plus">+</span></div>
-              <div class="card-art grid-bg bg-pink">
-                <div class="steps">
-                  <p class="mono" style="font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey)">Applied steps</p>
-                  <ol>
-                    <li><b>1</b>Open members.csv</li>
-                    <li><b>2</b>Remove duplicate rows</li>
-                    <li><b>3</b>Fill missing · median</li>
-                    <li><b>4</b>Split train / eval</li>
-                  </ol>
-                  <p class="out" data-out></p>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" data-rise data-demo="vally">
-              <div class="card-h"><h3>Vally is an AI whiteboard. <span class="draft">Description to come.</span></h3><span class="plus">+</span></div>
-              <div class="card-art grid-bg bg-pink">
-                <div class="board">
-                  <svg aria-hidden="true"><path data-wire d="" /></svg>
-                  <span class="note" data-n="0">Q4 plan</span>
-                  <span class="note" data-n="1">Customer calls</span>
-                  <span class="note" data-n="2">Pricing ideas</span>
-                  <span class="note" data-n="3">Hiring</span>
-                  <span class="spark">✦ Group by theme</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="card" data-rise data-demo="think">
-              <div class="card-h"><h3>When a customer pushes back, <span>it thinks again.</span></h3><span class="plus">+</span></div>
-              <div class="card-art bg-ink">
-                <canvas class="fill" data-think aria-hidden="true"></canvas>
-                <p class="cap">An impression of System 1.5 thinking, not a diagram of the model.</p>
-              </div>
-            </article>
-
-            <article class="card" data-rise data-demo="hinglish">
-              <div class="card-h"><h3>It understands how customers write. <span>Including Hinglish.</span></h3><span class="plus">+</span></div>
-              <div class="card-art grid-bg bg-green">
-                <div class="chat">
-                  <p class="msg"><span data-type-to="sorry bhaiya office se late ho gaya, 6 baje possible nahi hota"></span><small>Sorry, got late from office. 6 PM isn’t possible for me.</small></p>
-                  <p class="tag">time_clash · 0.86</p>
-                </div>
-              </div>
-            </article>
+          <p class="eyebrow" data-rise><i></i>The problem</p>
+          <p class="lede" data-rise><span class="k">Businesses everywhere want AI customer support,</span> <span class="g">but today it is priced like a luxury.</span></p>
+          <div class="figs" data-rise>
+            <div class="fig"><p class="big">~$1</p><p>Leading AI agents charge around $1 per resolved conversation, and bills rise as the AI works better.<sup>1</sup></p></div>
+            <div class="fig"><p class="big">₹1.35</p><p>Per AI reply on a popular WhatsApp platform’s AI add-on.<sup>2</sup></p></div>
+            <div class="fig"><p class="big">59%</p><p>Of Indian SMEs are excluded from mainstream AI by the cost of tools, infrastructure and training.<sup>3</sup></p></div>
+            <div class="fig"><p class="big">9 in 10</p><p>Customers say removing access to humans reduced their loyalty.<sup>4</sup></p></div>
           </div>
+          <ol class="sources" data-rise>
+            <li>AI customer support pricing comparisons (Macha, Fin, Quidget), 2026.</li>
+            <li>WhatsApp platform pricing comparisons (Jeedesigns, CompareBizTech), 2026.</li>
+            <li>MSME AI adoption and cost (Protium), 2026.</li>
+            <li>Glance 2026 CX report (ConsumerAffairs).</li>
+          </ol>
         </div>
       </section>
 
-      <!-- Numbers: all from the current site -->
-      <section class="sec">
-        <div class="guides" aria-hidden="true"><div class="col"><i></i><i></i><i></i><i></i></div></div>
-        <div class="col">
-          <p class="lede" data-rise><span class="k">Built to stay small.</span> <span class="g">So it’s cheap to run and fast to answer.</span></p>
-          <div class="stats" data-rise>
-            <div class="stat"><p class="big"><span data-count="0.8" data-dp="1">0</span><small>B</small></p><p>Parameters in Ally 1.0.</p></div>
-            <div class="stat"><p class="big"><span data-count="1">0</span></p><p>Pass to decide, score its confidence and reply.</p></div>
-            <div class="stat"><p class="big"><span data-count="1.4" data-dp="1">0</span><small>M</small></p><p>Rows in the file PeakML cleans in its demo.</p></div>
-            <div class="stat"><p class="big"><span data-count="0">0</span></p><p>Network calls PeakML makes. Nothing leaves your machine.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Ally: dark, scroll-driven -->
+      <!-- 3. Ally's answer, problem by problem -->
       <section class="sec dark" id="ally">
         <div class="guides" aria-hidden="true"><div class="col"><i></i><i></i><i></i><i></i></div></div>
         <div class="col">
-          <p class="eyebrow g" data-rise><i></i>Model 01 · In development · Releasing early January 2027</p>
-          <p class="lede" data-rise><span class="k">Ally 1.0 is a small model for customer conversations.</span> <span class="g">In one fast pass it picks from the choices your business defines, gives a calibrated confidence and writes a one-line reply to the customer.</span></p>
-
-          <div class="story">
-            <div class="stage-col">
-              <div class="stage-wrap">
-                <div class="stage">
-                  <div class="bar"><span>ally-1.0</span><span class="sys" data-sys>System 1</span></div>
-                  <div class="scene" data-scene="0">
-                    <p class="say">I bought headphones last week and they stopped working.</p>
-                    <p class="say">It’s order 48213. I just want my money back. So can I get the refund today?</p>
-                  </div>
-                  <div class="scene" data-scene="1">
-                    <p class="k">Scoring your choices</p>
-                    <ul class="bars" data-bars>
-                      <li><span>answer_from_kb</span><i></i><em>0.00</em></li>
-                      <li><span>look_up_order</span><i></i><em>0.00</em></li>
-                      <li><span>issue_refund</span><i></i><em>0.00</em></li>
-                      <li><span>ask_clarifying_question</span><i></i><em>0.00</em></li>
-                      <li><span>escalate_to_human</span><i></i><em>0.00</em></li>
-                    </ul>
-                  </div>
-                  <div class="scene" data-scene="2">
-                    <p class="say">sorry bhaiya office se late ho gaya, 6 baje possible nahi hota<small>Sorry, got late from office. 6 PM isn’t possible for me.</small></p>
-                    <p class="say ai">Totally understand, Riya! Want me to move you to the 8 PM batch instead?</p>
-                    <p class="say">nahi yaar batch change nahi karna. recording bhej do<small>No, I don’t want to change batch. Send the recording.</small></p>
-                  </div>
-                  <div class="scene" data-scene="3">
-                    <canvas class="fill" data-think2 aria-hidden="true"></canvas>
-                    <div class="over"><p class="k">Objection detected · deciding again</p><p class="dec">escalate_human · 0.71</p></div>
-                  </div>
-                  <div class="scene" data-scene="4">
-                    <p class="k">Decision</p>
-                    <p class="dec">escalate_to_human</p>
-                    <p style="margin-top: 10px; color: rgb(245 245 245 / 0.7)">Confidence 0.87 · over ₹15,000, so a person decides.</p>
-                    <p class="say ai" style="margin-top: 22px">I’ve passed your refund to our team. They’ll get back to you within 24 hours.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="beats">
-              <div class="beat" data-beat="0"><p class="n">01</p><h3>You set the choices. It picks one.</h3><p>There are no fixed labels. Pass in your options with each request, and the one it picks triggers your tool or workflow.</p></div>
-              <div class="beat" data-beat="1"><p class="n">02</p><h3>It decides and replies in one pass.</h3><p>A decision head scores each choice and gives a confidence. A language head writes one line to the customer that matches the decision.</p></div>
-              <div class="beat" data-beat="2"><p class="n">03</p><h3>It understands how customers write.</h3><p>Trained on customer conversations, including Hinglish and other code-mixed messages.</p></div>
-              <div class="beat" data-beat="3"><p class="n">04</p><h3>When a customer pushes back, it thinks again.</h3><p>It weighs the objection against its earlier decision and decides again, without writing out its reasoning.</p></div>
-              <div class="beat" data-beat="4"><p class="n">05</p><h3>It knows its limits. A person takes over.</h3><p>When Ally 1.0 isn’t sure, or your policy says a person should decide, it hands over instead of guessing.</p><p style="margin-top: 24px"><a href="#" class="btn btn-ally">Learn more about Ally 1.0 <span class="arr">›</span></a></p></div>
-            </div>
+          <p class="eyebrow g" data-rise><i></i>Ally 1.0</p>
+          <p class="lede" data-rise><span class="k">Ally 1.0 is deliberately specialised in handling customers</span> <span class="g">and nothing else.</span></p>
+          <div class="pairs">
+            <div class="pair" data-rise><p class="prob">Agent projects cancelled over cost, unclear value and weak risk controls.</p><div><h3>You set the choices. It picks one.</h3><p>There are no fixed labels. Pass in your options with each request, like refund · replace · escalate, and the one it picks triggers your tool or workflow.</p></div></div>
+            <div class="pair" data-rise><p class="prob">Bills that rise as the AI works better.</p><div><h3>It stays small. So does the bill.</h3><p>Built to do one job well, so it’s cheap to run and fast to answer.</p></div></div>
+            <div class="pair" data-rise><p class="prob">Tools that struggle with how Indian customers actually write.</p><div><h3>It understands how customers write.</h3><p>Trained on customer conversations, including Hinglish and other code-mixed messages.</p></div></div>
+            <div class="pair" data-rise><p class="prob">Fast replies that still leave customers frustrated.</p><div><h3>When a customer pushes back, it thinks again.</h3><p>When a customer objects to its decision, Ally 1.0 switches itself into a slower mode, System 1.5. It weighs the objection against its earlier decision and decides again.</p></div></div>
+            <div class="pair" data-rise><p class="prob">Customers who can’t reach a person.</p><div><h3>It knows its limits. A person takes over.</h3><p>When Ally 1.0 isn’t sure, or your policy says a person should decide, it hands over instead of guessing.</p></div></div>
           </div>
         </div>
       </section>
 
-      <!-- Picture card: the landscape, with parallax -->
-      <section class="sec" id="story">
+      <!-- 4. Why it's small -->
+      <section class="sec">
         <div class="col">
           <div class="pic" data-pic>
             <div class="pic-img" data-pic-img></div>
             <div class="pic-in">
-              <h2><span class="ln"><span>Practical AI</span></span><span class="ln"><span>for <em>everyone.</em></span></span></h2>
+              <h2><span class="ln"><span>Everyone’s building</span></span><span class="ln"><span>the biggest AI.</span></span><span class="ln"><span><em>We’re not.</em></span></span></h2>
               <div class="pic-row">
-                <p><strong>Built by a founder who has failed six times.</strong> Three product companies, two service companies and one edtech. This time, we’ve learned the lessons.</p>
-                <a href="#" class="btn btn-pink">Join us <span class="arr">›</span></a>
+                <p><strong>Small. Cheap. Actually works.</strong> Ally 1.0 has 0.8 billion parameters, built to do one job well.</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Close -->
-      <section class="sec tint" id="close">
+      <!-- 5. Who's behind it -->
+      <section class="sec" id="company">
         <div class="guides" aria-hidden="true"><div class="col"><i></i><i></i><i></i><i></i></div></div>
-        <div class="col close">
-          <div data-rise>
-            <h2>Practical AI for everyone.</h2>
-            <p class="sub">We’re raising. If you back practical AI built in India, we’d like to send you our deck.</p>
-            <div class="btns"><a href="#" class="btn btn-ink">Request the deck <span class="arr">›</span></a><a href="#" class="btn btn-line">Contact us</a></div>
+        <div class="col">
+          <p class="eyebrow" data-rise><i></i>Orionac</p>
+          <p class="lede" data-rise><span class="k">Practical AI for everyone.</span> <span class="g">From India, for the world.</span></p>
+          <div class="who">
+            <div data-rise><h3>Built by a founder who has failed six times.</h3><p>Three product companies, two service companies and one edtech. This time, we’ve learned the lessons. Orionac Private Limited, Chennai.</p></div>
+            <div data-rise><h3>Backed by the programmes that build AI companies.</h3><p>Google for Startups, NVIDIA Inception and AWS Activate.</p></div>
+            <div data-rise><h3>Built in the open, free for anyone to use.</h3><p>Our open-source tools: <a href="#" class="tlink">PeakML <span class="arr">›</span></a> <a href="#" class="tlink">Vally <span class="arr">›</span></a></p></div>
           </div>
-          <div class="side" data-rise><span class="ic"><i></i></span><h3>Download PeakML</h3><p>Free, no account, nothing leaves your machine. Windows 10 or later.</p><a href="#" class="tlink">Download for Windows <span class="arr">›</span></a></div>
-          <div class="side" data-rise><span class="ic"><i style="background: var(--ally)"></i></span><h3>Follow Ally 1.0</h3><p>Releasing early January 2027. This page will be updated as we get closer.</p><a href="#" class="tlink">Learn more <span class="arr">›</span></a></div>
+        </div>
+      </section>
+
+      <!-- 6. One ask -->
+      <section class="sec tint" id="pilot">
+        <div class="guides" aria-hidden="true"><div class="col"><i></i><i></i><i></i><i></i></div></div>
+        <div class="col ask">
+          <div data-rise>
+            <p class="eyebrow g"><i></i>Pilot</p>
+            <h2>Join the pilot.</h2>
+            <p class="sub"><span class="draft">Ally 1.0 releases early January 2027. Pilot businesses use it first.</span></p>
+          </div>
+          <form class="pform" data-rise onsubmit="return false">
+            <label><span>Full name</span><input placeholder="Your name" /></label>
+            <label><span class="draft">Business</span><input placeholder="Business name" /></label>
+            <label><span>Work email</span><input type="email" placeholder="you@business.com" /></label>
+            <label><span class="draft">WhatsApp number (optional)</span><input placeholder="+91" /></label>
+            <label class="wide"><span class="draft">How do you handle customer messages today? (optional)</span><textarea rows="3"></textarea></label>
+            <p class="wide consent"><span class="draft">We use these details only to contact you about the pilot.</span> <a href="#" class="tlink">Privacy policy</a></p>
+            <p class="wide"><button class="btn btn-pink" type="submit">Join the pilot <span class="arr">›</span></button></p>
+          </form>
         </div>
       </section>
     </main>
@@ -239,7 +143,7 @@
       <div class="col ftr-grid">
         <div><img src="./lockup-ink.svg" alt="Orionac" /><p class="tag">Practical AI for everyone</p></div>
         <div><h4>Products</h4><a href="#">Ally 1.0</a><a href="#">PeakML</a><a href="#">Vally</a></div>
-        <div><h4>Company</h4><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a></div>
+        <div><h4>Company</h4><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a><a href="#">Investors: request the deck</a></div>
         <div><h4>Legal</h4><a href="#">Terms of use</a><a href="#">Privacy policy</a><a href="#">Cookies</a></div>
         <div><h4>Elsewhere</h4><a href="#">GitHub</a></div>
       </div>
