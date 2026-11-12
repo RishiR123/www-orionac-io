@@ -2,7 +2,7 @@
 // hero, a fade as sections arrive, parallax on the landscape and the pixel
 // band above the footer.
 // Nothing here pretends to be a live product. Pixel art reuses src/pixel.js.
-import { ALLY_STEPS, STEPS, pixelBand } from '/src/pixel.js'
+import { ACCENT, ALLY_STEPS, STEPS, pixelBand, pixelMark } from '/src/pixel.js'
 
 const clamp = (v) => Math.min(1, Math.max(0, v))
 const hash = (n) => {
@@ -89,6 +89,12 @@ function picture() {
   picImg.style.transform = still ? 'none' : `translateY(${((0.5 - p) * 90).toFixed(1)}px) scale(${(1.1 - p * 0.08).toFixed(3)})`
 }
 
+// ---------------------------------------------------------------- Ally mark
+// Ally's horned mark, built from blocks, once, as the Ally page draws it.
+const allyMark = pixelMark($('[data-allymark]'), 20, { horns: true, steps: ALLY_STEPS, accent: ACCENT })
+let markT = 0
+let markOn = false
+
 // ---------------------------------------------------------------- band
 const bandCanvas = $('[data-band]')
 const band = pixelBand(bandCanvas, { cell: 12, steps: STEPS })
@@ -113,6 +119,11 @@ const frame = (now) => {
   rise()
   if (seen.get(ribbonCanvas)) ribbon(still ? 3 : t)
   picture()
+  if (!markOn && $('[data-allymark]').getBoundingClientRect().top < innerHeight * 0.85) markOn = true
+  if (markOn && markT < 1.7) {
+    markT = still ? 2 : markT + dt
+    allyMark(Math.min(1, markT / 1.4), 0)
+  }
   if (seen.get(bandCanvas)) band(still ? 2 : t)
   requestAnimationFrame(frame)
 }

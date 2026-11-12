@@ -75,14 +75,43 @@
       <section class="sec dark" id="ally">
         <div class="guides" aria-hidden="true"><div class="col"><i></i><i></i><i></i><i></i></div></div>
         <div class="col">
-          <p class="eyebrow g" data-rise><i></i>Ally 1.0</p>
-          <p class="lede" data-rise><span class="k">Ally 1.0 is deliberately specialised in handling customers</span> <span class="g">and nothing else.</span></p>
-          <div class="pairs">
-            <div class="pair" data-rise><p class="prob">Agent projects cancelled over cost, unclear value and weak risk controls.</p><div><h3>You set the choices. It picks one.</h3><p>There are no fixed labels. Pass in your options with each request, like refund · replace · escalate, and the one it picks triggers your tool or workflow.</p></div></div>
-            <div class="pair" data-rise><p class="prob">Bills that rise as the AI works better.</p><div><h3>It stays small. So does the bill.</h3><p>Built to do one job well, so it’s cheap to run and fast to answer.</p></div></div>
-            <div class="pair" data-rise><p class="prob">Tools that struggle with how Indian customers actually write.</p><div><h3>It understands how customers write.</h3><p>Trained on customer conversations, including Hinglish and other code-mixed messages.</p></div></div>
-            <div class="pair" data-rise><p class="prob">Fast replies that still leave customers frustrated.</p><div><h3>When a customer pushes back, it thinks again.</h3><p>When a customer objects to its decision, Ally 1.0 switches itself into a slower mode, System 1.5. It weighs the objection against its earlier decision and decides again.</p></div></div>
-            <div class="pair" data-rise><p class="prob">Customers who can’t reach a person.</p><div><h3>It knows its limits. A person takes over.</h3><p>When Ally 1.0 isn’t sure, or your policy says a person should decide, it hands over instead of guessing.</p></div></div>
+          <!-- Name, one line, spec chips: the Anthropic and Mistral pattern -->
+          <div class="mhead" data-rise>
+            <canvas class="mmark" data-allymark aria-hidden="true"></canvas>
+            <div>
+              <h2 class="mname">Ally 1.0</h2>
+              <p class="mline">Deliberately specialised in handling customers, and nothing else.</p>
+              <div class="mchips"><span>0.8B</span><span>One pass</span><span>Hinglish</span><span>Early January 2027</span></div>
+            </div>
+          </div>
+
+          <!-- What goes in, what comes out: the Liquid pattern. Drawn from the brief's architecture. -->
+          <div class="flow" data-rise>
+            <div class="fcol">
+              <p class="flabel">In</p>
+              <span class="fbox">Customer message</span>
+              <span class="fbox">Your choices</span>
+              <span class="fbox">Your policy</span>
+            </div>
+            <svg class="fwire" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 C 55 18, 45 50, 100 50" /><path d="M0 50 L 100 50" /><path d="M0 82 C 55 82, 45 50, 100 50" /></svg>
+            <div class="fcore"><p class="fname">Ally 1.0</p><p class="fsub">One pass</p></div>
+            <svg class="fwire" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C 55 50, 45 18, 100 18" /><path d="M0 50 L 100 50" /><path d="M0 50 C 55 50, 45 82, 100 82" /></svg>
+            <div class="fcol">
+              <p class="flabel">Out</p>
+              <span class="fbox out">Decision + confidence</span>
+              <span class="fbox out">One-line reply</span>
+              <span class="fbox out">Or: hand to a person</span>
+            </div>
+          </div>
+
+          <!-- Five answers to the problem, titles only. Details live on the Ally page. -->
+          <div class="tiles">
+            <div class="tile" data-rise><p class="ttag">Your rules</p><h3>You set the choices. It picks one.</h3></div>
+            <div class="tile" data-rise><p class="ttag">Your bill</p><h3>It stays small. So does the bill.</h3></div>
+            <div class="tile" data-rise><p class="ttag">Your customers</p><h3>It understands how customers write.</h3></div>
+            <div class="tile" data-rise><p class="ttag">Pushback</p><h3>When a customer pushes back, it thinks again.</h3></div>
+            <div class="tile" data-rise><p class="ttag">Handoff</p><h3>It knows its limits. A person takes over.</h3></div>
+            <a href="#" class="tile tile-go" data-rise><p class="ttag">Ally 1.0</p><h3>How it works <span class="arr">›</span></h3></a>
           </div>
         </div>
       </section>
